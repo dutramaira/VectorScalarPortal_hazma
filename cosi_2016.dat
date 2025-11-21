@@ -1,0 +1,12 @@
+# 2016 COSI balloon energy resolution (sigma/E). 
+# From fit 0.31x^(-0.95) of https://arxiv.org/pdf/2203.00695
+# Columns: energy (MeV), 1-sigma energy resolution
+0.2,0.607e-2
+0.551,0.232e-2
+0.662,0.195e-2
+1.,0.132e-2
+1.157,0.115e-2
+1.834,0.074e-2
+3.,0.046e-2
+4.,0.035e-2
+5.,0.029e-2
