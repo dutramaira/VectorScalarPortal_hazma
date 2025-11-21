@@ -36,13 +36,13 @@ To enable Hazma to load the COSI 2016 energy resolution and diffuse flux, add th
 **hazma/gamma_ray_parameters.py** in your local Hazma installation:
 
 ```python
-# target information
+# Target information
 
 cosi2016_diffuse_target_einasto = TargetParams(J=4.365e28, D=1.914e25, dOmega=3.209)
 ```
 
 ```python
-# energy resolution
+# Energy resolution
 
 _e_res_cosi_interp = _generate_interp(
     "energy_res",
@@ -74,7 +74,8 @@ def energy_res_cosi(energy):
 ```
 
 ```python
-# flux measurements
+# Flux measurements
+
 # COSI observations in the search region |l| < 65, |b| < 45. 
 # From Tab. 2 of Karwin+23 https://arxiv.org/pdf/2310.12206
 
@@ -85,6 +86,7 @@ cosi2016_diffuse_einasto = _generate_flux_measurement(
 
 After adding this, Hazma will be able to load and use the COSI 2016 flux and energy–resolution data in the same way as its other built-in telescopes.
 
+If you have any feedback about this implementation or need help using the notebook, feel free to open an issue or write to mdutrava@mail.nasa.gov
 
 ## Citing
 
