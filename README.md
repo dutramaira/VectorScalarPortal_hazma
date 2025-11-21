@@ -13,9 +13,8 @@ As a concrete example, this repository also includes input files for the COSI 20
 
 > **VectorScalarPortalModel_hazma.ipynb**
 
-* Full implementation of the vector–scalar portal model class
-* Examples of how to compute spectra fluxes and indirect detection limits
-* Usage examples for reproducing and adapting the model inside Hazma
+* Full implementation of the vector–scalar portal model class, as described in Appendix A of ([arXiv:2508.15891](https://arxiv.org/abs/2508.15891))
+* Examples of how to compute spectra, fluxes and indirect detection limits
 
 > **cosi_2016.dat**
 
