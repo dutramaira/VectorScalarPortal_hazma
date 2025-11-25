@@ -89,7 +89,7 @@ If you have any feedback about this implementation or need help using the notebo
 
 ## Citing
 
-If you use this notebook, the model implementation, or the COSI 2016 processing scripts in academic work, please cite:
+If you use the content of this repository in your research, please cite:
 
 ```
 @article{Dutra:2025cwn,
