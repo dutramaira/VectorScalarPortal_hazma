@@ -57,12 +57,12 @@ def energy_res_cosi(energy):
     Parameters
     ----------
     energy: array-like
-        Energy where the energy resoltuon should be evaluated.
+        Energy where the energy resolution should be evaluated.
 
     Returns
     -------
     e_res: array-like
-        Energy resoluton delta_e(e) / e.
+        Energy resolution delta_e(e) / e.
 
     References
     ----------
