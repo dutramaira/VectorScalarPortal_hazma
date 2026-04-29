@@ -99,6 +99,7 @@ If you use the content of this repository in your research, please cite:
     archivePrefix = "arXiv",
     primaryClass = "hep-ph",
     month = "8",
-    year = "2025"
+    year = "2025",
+    doi = "10.1007/JHEP04(2026)209"
 }
 ```
